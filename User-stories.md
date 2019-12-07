@@ -4,5 +4,4 @@
 
 **User stories for UI and interaction**
 
-[Google doc for UI interaction]
-(https://docs.google.com/document/d/0B818b7b2_kAxampVOUYyMUJFVGZ6bkxHcGJEbGJMTDBtWEU0/edit#)
+[Google doc for UI interaction](https://docs.google.com/document/d/0B818b7b2_kAxampVOUYyMUJFVGZ6bkxHcGJEbGJMTDBtWEU0/edit)
